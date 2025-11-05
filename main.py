@@ -5,7 +5,7 @@ url = ("https://newsapi.org/v2/everything?q=tesla&"
        "from=2025-10-05&sortBy=publishedAt&"
        "apiKey=1d6bf2ce7afc40ffbc8007981eff4f1d")
 
-#Make a request
+#Make a requestgg
 request = requests.get(url)
 
 #Get a dictionary with data
